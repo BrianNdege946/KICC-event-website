@@ -1,0 +1,98 @@
+# Environment Variables
+.env
+.env.local
+.env*.local
+.env.production.local
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv
+
+# Credentials & Sensitive Data
+credentials.json
+secrets.json
+config/credentials.js
+.apikeys
+*.pem
+*.key
+*.crt
+
+# Build & Deployment
+build/
+dist/
+.build/
+*.tar.gz
+*.zip
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+*.mongo
+
+# Cache
+.cache/
+*.cache
+.eslintcache
+
+# OS
+.AppleDouble
+.LSOverride
+.TemporaryItems
+.VolumeIcon.icns
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Local testing
+test-credentials.js
+sandbox-test.html
+local-config.js
+
+# CI/CD
+.github/workflows/*.log
+.gitlab-ci.yml.local
+
+# Payment Gateway Test Files
+pesapal-test.js
+zenlipa-test.js
+ticketsasa-test.js
+sms-test.log
+email-test.log
+
+# Unused/Old Files
+archive/
+old/
+deprecated/
+*-old.js
+*-backup.html

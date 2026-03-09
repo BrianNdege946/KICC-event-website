@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KICC Music Launch - Event Booking Platform</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <meta name="description" content="Book tickets for the KICC Music Launch event in Nairobi. Early bird discounts available!">
+    <meta name="theme-color" content="#ff6b00">
+</head>
+<body>
+    <!-- STEP 1: NAVIGATION BAR -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">
+                <h1 class="logo">
+                    <i class="fas fa-music"></i> KICC Music Launch-Brian Ndege.
+                </h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#tickets" class="nav-link">Tickets</a></li>
+                <li><a href="#speakers" class="nav-link">Artists</a></li>
+                <li><a href="#faq" class="nav-link">FAQ</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- STEP 2: HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=1200&h=600&fit=crop" alt="Concert Background" class="hero-image">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h2 class="hero-title animate__animated animate__fadeInDown">
+                KICC Music Launch 2026
+            </h2>
+            <p class="hero-subtitle animate__animated animate__fadeInUp">
+                Experience the biggest music event of the year at Kenya International Convention Centre 
+            </p>
+            <div class="event-details">
+                <div class="detail-item">
+                    <i class="fas fa-calendar"></i>
+                    <span id="event-date">April 20, 2026</span>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>KICC, Nairobi</span>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-clock"></i>
+                    <span>6:00 PM - Midnight</span>
+                </div>
+            </div>
+            
+            <!-- STEP 3: COUNTDOWN TIMER -->
+            <div class="countdown-container">
+                <h3>Event Starts In:</h3>
+                <div class="countdown">
+                    <div class="countdown-item">
+                        <span id="days" class="countdown-value">00</span>
+                        <p>Days</p>
+                    </div>
+                    <div class="countdown-item">
+                        <span id="hours" class="countdown-value">00</span>
+                        <p>Hours</p>
+                    </div>
+                    <div class="countdown-item">
+                        <span id="minutes" class="countdown-value">00</span>
+                        <p>Minutes</p>
+                    </div>
+                    <div class="countdown-item">
+                        <span id="seconds" class="countdown-value">00</span>
+                        <p>Seconds</p>
+                    </div>
+                </div>
+            </div>
+
+            <button class="cta-button" id="book-now-btn">
+                <i class="fas fa-ticket-alt"></i> Book Now
+            </button>
+        </div>
+    </section>
+
+    <!-- STEP 4: TICKET TIERS SECTION -->
+    <section id="tickets" class="tickets-section">
+        <div class="container">
+            <h2 class="section-title">Choose Your Ticket</h2>
+            <p class="section-subtitle">Early bird discounts available for limited time only!</p>
+            
+            <div class="tickets-grid">
+                <!-- Early Bird Ticket -->
+                <div class="ticket-card early-bird">
+                    <div class="ticket-badge">Early Bird</div>
+                    <h3>Early Bird Pass</h3>
+                    <p class="ticket-price">
+                        <span class="currency">KES</span>
+                        <span class="amount">1,999</span>
+                    </p>
+                    <p class="original-price">Regular: KES 3,500</p>
+                    <p class="discount-badge">-43% OFF</p>
+                    <ul class="ticket-features">
+                        <li><i class="fas fa-check"></i> General Admission</li>
+                        <li><i class="fas fa-check"></i> Event T-Shirt</li>
+                        <li><i class="fas fa-check"></i> Welcome Drink</li>
+                        <li><i class="fas fa-times"></i> VIP Parking</li>
+                        <li><i class="fas fa-times"></i> Meet & Greet</li>
+                    </ul>
+                    <button class="buy-ticket-btn" data-ticket="early-bird" data-price="1999">
+                        Buy Early Bird
+                    </button>
+                    <p class="availability">Only 50 left!</p>
+                </div>
+
+                <!-- Standard Ticket -->
+                <div class="ticket-card standard">
+                    <div class="ticket-badge">Most Popular</div>
+                    <h3>Standard Pass</h3>
+                    <p class="ticket-price">
+                        <span class="currency">KES</span>
+                        <span class="amount">3,500</span>
+                    </p>
+                    <ul class="ticket-features">
+                        <li><i class="fas fa-check"></i> General Admission</li>
+                        <li><i class="fas fa-check"></i> Event T-Shirt</li>
+                        <li><i class="fas fa-check"></i> Welcome Drink</li>
+                        <li><i class="fas fa-check"></i> VIP Parking</li>
+                        <li><i class="fas fa-times"></i> Meet & Greet</li>
+                    </ul>
+                    <button class="buy-ticket-btn" data-ticket="standard" data-price="3500">
+                        Buy Standard
+                    </button>
+                </div>
+
+                <!-- VIP Ticket -->
+                <div class="ticket-card vip">
+                    <div class="ticket-badge">Premium</div>
+                    <h3>VIP Pass</h3>
+                    <p class="ticket-price">
+                        <span class="currency">KES</span>
+                        <span class="amount">7,999</span>
+                    </p>
+                    <ul class="ticket-features">
+                        <li><i class="fas fa-check"></i> VIP Seating</li>
+                        <li><i class="fas fa-check"></i> Premium T-Shirt</li>
+                        <li><i class="fas fa-check"></i> Unlimited Drinks</li>
+                        <li><i class="fas fa-check"></i> VIP Parking</li>
+                        <li><i class="fas fa-check"></i> Meet & Greet with Artists</li>
+                    </ul>
+                    <button class="buy-ticket-btn" data-ticket="vip" data-price="7999">
+                        Buy VIP
+                    </button>
+                </div>
+
+                <!-- Table Reservation -->
+                <div class="ticket-card table">
+                    <div class="ticket-badge">Group</div>
+                    <h3>Table (10 Persons)</h3>
+                    <p class="ticket-price">
+                        <span class="currency">KES</span>
+                        <span class="amount">79,999</span>
+                    </p>
+                    <ul class="ticket-features">
+                        <li><i class="fas fa-check"></i> 10 VIP Tickets</li>
+                        <li><i class="fas fa-check"></i> Reserved Table</li>
+                        <li><i class="fas fa-check"></i> Bottle Service</li>
+                        <li><i class="fas fa-check"></i> Premium Parking (5 spots)</li>
+                        <li><i class="fas fa-check"></i> Priority Check-in</li>
+                    </ul>
+                    <button class="buy-ticket-btn" data-ticket="table" data-price="79999">
+                        Reserve Table
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STEP 5: SPEAKERS/ARTISTS SECTION -->
+    <section id="speakers" class="speakers-section">
+        <div class="container">
+            <h2 class="section-title">Featured Artists</h2>
+            <p class="section-subtitle">Lineup of amazing performances</p>
+            
+            <div class="speakers-grid">
+                <div class="speaker-card">
+                    <img src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=300&h=300&fit=crop" alt="Artist">
+                    <div class="speaker-info">
+                        <h3>Kendrick Lamar</h3>
+                        <p class="speaker-role">Headline Act</p>
+                        <p class="speaker-bio">Multi-award winning artist known for hit singles</p>
+                    </div>
+                </div>
+
+                <div class="speaker-card">
+                    <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=300&h=300&fit=crop" alt="Artist">
+                    <div class="speaker-info">
+                        <h3>Yobrah</h3>
+                        <p class="speaker-role">Main Performer-Brian Ndege Yobrah</p>
+                        <p class="speaker-bio">DJ and producer with international recognition</p>
+                    </div>
+                </div>
+
+                <div class="speaker-card">
+                    <img src="https://images.unsplash.com/photo-1494736622958-3b2344fd518a?w=300&h=300&fit=crop" alt="Artist">
+                    <div class="speaker-info">
+                        <h3>Artist Name 3</h3>
+                        <p class="speaker-role">Rising Star</p>
+                        <p class="speaker-bio">Emerging talent with viral music hits</p>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="agenda-title">Event Schedule</h3>
+            <div class="agenda">
+                <div class="agenda-item">
+                    <div class="time">6:00 PM - 6:30 PM</div>
+                    <div class="activity">Gates Open & Registration</div>
+                </div>
+                <div class="agenda-item">
+                    <div class="time">6:30 PM - 7:30 PM</div>
+                    <div class="activity">Opening Act & DJ Sets</div>
+                </div>
+                <div class="agenda-item">
+                    <div class="time">7:30 PM - 9:00 PM</div>
+                    <div class="activity">Artist Name 1 Performance</div>
+                </div>
+                <div class="agenda-item">
+                    <div class="time">9:00 PM - 10:00 PM</div>
+                    <div class="activity">Artist Name 2 Performance</div>
+                </div>
+                <div class="agenda-item">
+                    <div class="time">10:00 PM - 12:00 AM</div>
+                    <div class="activity">Headline Act & DJ After Party</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STEP 6: FAQ SECTION -->
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What is the refund policy?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Refunds are available up to 7 days before the event with a 10% processing fee. No refunds will be issued within 7 days of the event. However, tickets can be transferred to another person free of charge.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Is there secure parking available?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! KICC provides secure parking facilities at KES 500 per vehicle. VIP ticket holders receive complimentary parking. Parking is monitored 24/7 with security personnel and CCTV cameras.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What security measures are in place?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>The event will have enhanced security with professional security team, metal detectors at entry points, bag checks, and perimeter fencing. We maintain strict safety protocols and work with local authorities.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Can I get a refund if I can't attend?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Refunds are subject to our policy outlined above. However, you can always transfer your ticket to someone else at no extra charge through our portal.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How will I receive my e-ticket?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>After successful payment, your e-ticket will be sent via email and SMS within 5 minutes. You can also access it from your dashboard. The ticket contains a unique QR code for entry.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What payment methods do you accept?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We accept multiple payment methods including M-Pesa (Pesapal), Zenlipa, TicketSasa, credit cards, and bank transfers. All payments are processed through secure gateways.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STEP 7: GOOGLE MAPS LOCATION -->
+    <section class="location-section">
+        <div class="container">
+            <h2 class="section-title">Event Location</h2>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.797145661057!2d36.81209532346901!3d-1.2833049989847958!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f1704ff3e0b5b%3A0x5d1f1f1f1f1f1f1f!2sKenya%20International%20Convention%20Centre!5e0!3m2!1sen!2ske!4v1234567890" 
+                        width="100%" 
+                        height="400" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+            <div class="location-details">
+                <div class="location-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Address</h3>
+                    <p>Kenya International Convention Centre (KICC)<br>City Hall Way, Nairobi 00100</p>
+                </div>
+                <div class="location-item">
+                    <i class="fas fa-phone"></i>
+                    <h3>Contact</h3>
+                    <p>+254 (0) 20 2222 567<br>info@kiccmusic.co.ke</p>
+                </div>
+                <div class="location-item">
+                    <i class="fas fa-directions"></i>
+                    <h3>Directions</h3>
+                    <p>Located at City Hall Way near Nairobi Central Business District. Easy access from all major roads.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STEP 8: CONTACT & SUPPORT SECTION -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get in Touch</h2>
+            
+            <div class="contact-content">
+                <div class="contact-form">
+                    <h3>Send us a Message</h3>
+                    <form id="contact-form">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+
+                <div class="contact-info">
+                    <h3>Quick Contact</h3>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <p><strong>Email</strong></p>
+                            <a href="mailto:brianndege35@gmail.com">brianndege35@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <p><strong>Phone</strong></p>
+                            <a href="tel:+254796814907">+254 796 814 907</a>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <p><strong>Support Hours</strong></p>
+                            <p>Mon - Fri: 9:00 AM - 6:00 PM<br>Sat - Sun: 10:00 AM - 4:00 PM</p>
+                        </div>
+                    </div>
+                    <div class="whatsapp-button">
+                        <a href="https://wa.me/254796814907?text=Hi%20I%20have%20a%20question%20about%20the%20KICC%20Music%20Launch%20event" target="_blank" class="whatsapp-link">
+                            <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STEP 9: PAYMENT MODAL -->
+    <div id="payment-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Complete Your Purchase</h2>
+            
+            <div class="payment-summary">
+                <div class="summary-item">
+                    <span>Ticket Type:</span>
+                    <strong id="summary-ticket">Early Bird Pass</strong>
+                </div>
+                <div class="summary-item">
+                    <span>Quantity:</span>
+                    <div class="quantity-control">
+                        <button id="qty-minus">-</button>
+                        <input type="number" id="quantity" value="1" min="1" max="10">
+                        <button id="qty-plus">+</button>
+                    </div>
+                </div>
+                <div class="summary-item total">
+                    <span>Total Amount:</span>
+                    <strong id="total-amount">KES 1,999</strong>
+                </div>
+            </div>
+
+            <div class="payment-options">
+                <h3>Select Payment Method</h3>
+                <div class="payment-methods">
+                    <div class="payment-method" id="payment-pesapal">
+                        <i class="fas fa-mobile-alt"></i>
+                        <p>Pay with M-Pesa<br>(via Pesapal)</p>
+                    </div>
+                    <div class="payment-method" id="payment-zenlipa">
+                        <i class="fas fa-credit-card"></i>
+                        <p>Pay with Card<br>(via Zenlipa)</p>
+                    </div>
+                    <div class="payment-method" id="payment-ticketsasa">
+                        <i class="fas fa-ticket-alt"></i>
+                        <p>Pay with Ticketsasa</p>
+                    </div>
+                </div>
+            </div>
+
+            <form id="payment-form" style="display:none;">
+                <input type="hidden" id="payment-gateway" value="">
+                <input type="hidden" id="ticket-type" value="">
+                <input type="hidden" id="ticket-price" value="">
+                <input type="text" placeholder="Full Name" id="buyer-name" required>
+                <input type="email" placeholder="Email Address" id="buyer-email" required>
+                <input type="tel" placeholder="Phone Number (254...)" id="buyer-phone" required>
+                <button type="submit" class="payment-submit-btn">Complete Payment</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- STEP 10: PAYMENT SUCCESS MODAL -->
+    <div id="success-modal" class="modal">
+        <div class="modal-content success-modal">
+            <i class="fas fa-check-circle"></i>
+            <h2>Payment Successful!</h2>
+            <p>Your ticket has been confirmed.</p>
+            <div class="ticket-confirmation">
+                <p><strong>Confirmation Number:</strong> <span id="confirmation-number"></span></p>
+                <p><strong>Email:</strong> <span id="confirmation-email"></span></p>
+            </div>
+            <p class="success-message">Check your email and SMS for your e-ticket with QR code. You can also download it from your dashboard.</p>
+            <button class="close-modal-btn">Close</button>
+        </div>
+    </div>
+
+    <!-- STEP 11: E-TICKET DASHBOARD (For ticket holders) -->
+    <section class="eticket-section" style="display:none;">
+        <div class="container">
+            <h2>My Tickets</h2>
+            <div class="eticket-container">
+                <div class="eticket">
+                    <div class="eticket-header">
+                        <h3>KICC Music Launch 2026</h3>
+                        <span class="ticket-status">Valid</span>
+                    </div>
+                    <div class="eticket-body">
+                        <div class="eticket-info">
+                            <p><strong>Ticket Type:</strong> VIP Pass</p>
+                            <p><strong>Date:</strong> April 20, 2026</p>
+                            <p><strong>Time:</strong> 6:00 PM</p>
+                            <p><strong>Seat:</strong> VIP-001</p>
+                        </div>
+                        <div class="qrcode-container">
+                            <img id="ticket-qrcode" src="" alt="QR Code">
+                            <p class="qr-id">ID: KICC2026MUSIC001</p>
+                        </div>
+                    </div>
+                    <div class="eticket-footer">
+                        <button class="download-btn">Download PDF</button>
+                        <button class="transfer-btn">Transfer Ticket</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Event</h3>
+                    <p>KICC Music Launch 2026 is the most anticipated music event, bringing together top artists and thousands of music lovers in Nairobi.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#tickets">Tickets</a></li>
+                        <li><a href="#speakers">Artists</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 KICC Music Launch. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms & Conditions</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- External Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode.js/1.5.3/qrcode.min.js"></script>
+    <script src="https://js.pesapal.com/PesaPal.js"></script>
+    
+    <!-- Main JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
